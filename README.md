@@ -4,9 +4,9 @@ A command-line tool built using shell scripting to analyze Nginx access logs and
 
 This project helps in practicing Linux command-line tools like `awk`, `sort`, `uniq`, `head`, `grep`, and `sed`, which are widely used in DevOps and system administration.
 
-🔗 **Project Page:** [https://roadmap.sh/projects/log-file-parser](https://roadmap.sh/projects/log-file-parser)
+🔗 **Project Page:** [https://roadmap.sh/projects/nginx-log-analyser]
 
-🔗 **GitHub Repository:** [https://github.com/VanshikaSalekar/log-analyzer](https://github.com/VanshikaSalekar/log-analyzer)
+🔗 **GitHub Repository:** [https://roadmap.sh/projects/nginx-log-analyser]
 
 ## 🎯 Project Goal
 
